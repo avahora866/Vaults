@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Master Improvement Note.md",
+                "file": "Schedule.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Master Improvement Note"
+              "title": "Schedule"
             }
           }
         ]
@@ -171,5 +171,7 @@
     }
   },
   "active": "505657cdfc6ec052",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "Master Improvement Note.md"
+  ]
 }
