@@ -125,14 +125,17 @@
             "id": "e856fad39021b3a4",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "canvas",
               "state": {
-                "file": "Note.md",
-                "mode": "source",
-                "source": false
+                "file": "Overview/General overview.canvas",
+                "viewState": {
+                  "x": 807,
+                  "y": -461.5,
+                  "zoom": -3.855750971973554
+                }
               },
-              "icon": "lucide-file",
-              "title": "Note"
+              "icon": "lucide-layout-dashboard",
+              "title": "General overview"
             }
           }
         ],
@@ -275,13 +278,15 @@
   },
   "active": "e856fad39021b3a4",
   "lastOpenFiles": [
+    "Overview/Status.md",
+    "Overview/IDENTITY CARD.md",
+    "Other/My Interests.md",
+    "Note.md",
     "Other/Marriage/Marriage notes 1.md",
     "Other/Marriage/Review.md",
     "Other/Marriage/Marriage process.md",
     "Other/Marriage/Marriage notes.md",
-    "Other/My Interests.md",
     "Career/Company Specific Prep/Fivium_Interview_Prep.md",
-    "Note.md",
     "Marriage notes.md",
     "Inner Growth/_Mastery/_Mastery.md",
     "Inner Growth/_Mastery/Deep Practice.md",
@@ -300,8 +305,6 @@
     "____Inner Growth/Habit/Habit Stacking.md",
     "____Inner Growth/Decisions/Problem Solving/Gap Analysis.md",
     "_____Health/Brain/Brain.md",
-    "______Career/Career Study Checklist.md",
-    "____Inner Growth/Productivity/Tasks.md",
     "Base test.base",
     "Coffee rexipe.canvas",
     "_Other/Car",
